@@ -16,7 +16,7 @@ import {
   User,
 } from 'lucide-react';
 import { dummyResumeData } from '../assets/assets';
-import PersonalInfoForm from '../compotents/PersonalinfoForm';
+import PersonalInfoForm from '../compotents/PersonalInfoForm';
 import ResumePreview from '../compotents/ResumePreview';
 import TemplateSelector from '../compotents/TemplateSelector';
 import ColorPicker from '../compotents/ColorPicker';

@@ -1,6 +1,6 @@
 import React from 'react'
 import { BookUpIcon} from 'lucide-react';
-import Title from "./title";
+import Title from './Title';
 
 
 const Testimonials = () => {
